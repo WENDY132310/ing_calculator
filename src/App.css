@@ -1,38 +1,110 @@
+/* Estilos generales para la app */
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+  font-family: 'Arial', sans-serif; /* Fuente limpia y legible */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Gradiente de fondo azul-púrpura */
+  min-height: 100vh; /* Ocupa toda la altura de la pantalla */
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding: 20px;
+  color: white; /* Texto blanco para contrastar con el fondo */
+}
+
+/* Título principal */
+.App h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Sombra para resaltar */
+}
+
+/* Contenedor del menú */
+.App > div {
+  background: rgba(255, 255, 255, 0.1); /* Fondo semi-transparente */
+  border-radius: 15px; /* Bordes redondeados */
+  padding: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2); /* Sombra suave */
+  backdrop-filter: blur(10px); /* Efecto de desenfoque para un look moderno */
+  max-width: 600px;
+  width: 100%;
+}
+
+/* Títulos de secciones */
+.App h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Botones del menú */
+.App button {
+  background: linear-gradient(45deg, #ff6b6b, #ffa500); /* Gradiente rojo-naranja */
   color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 5px;
+  border-radius: 25px; /* Bordes muy redondeados */
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s; /* Animación al hover */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
-.App-link {
-  color: #61dafb;
+.App button:hover {
+  transform: translateY(-3px); /* Efecto de elevación */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+/* Formulario */
+.App div div {
+  margin-bottom: 15px;
+}
+
+.App label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.App input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.8);
+  color: #333;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.App input:focus {
+  outline: none;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2), 0 0 5px #ff6b6b;
+}
+
+/* Resultados */
+.App pre {
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+  padding: 15px;
+  border-radius: 10px;
+  white-space: pre-wrap; /* Para que el texto largo se ajuste */
+  font-family: 'Courier New', monospace; /* Fuente monoespaciada para tablas */
+  max-height: 300px;
+  overflow-y: auto; /* Scroll si es muy largo */
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive: Ajustes para móviles */
+@media (max-width: 768px) {
+  .App h1 {
+    font-size: 2rem;
   }
-  to {
-    transform: rotate(360deg);
+  .App button {
+    width: 100%;
+    margin: 5px 0;
+  }
+  .App > div {
+    padding: 20px;
   }
 }
